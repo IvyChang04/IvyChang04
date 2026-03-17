@@ -9,7 +9,7 @@ I am a Software Engineer who loves architecting scalable distributed systems, in
 - **Experience:** Software Engineer at Sweep Digital Inc., building full-stack analytics platforms with React Native, Supabase, and GPT-5.
 - **Security:** Blue Team member for the Offensive Security Society (OSS), actively competing in WRCCDC.
 - **Currently exploring:** Advanced local LLM inference (Llama 3) and CUDA parallel programming.
-- **Reach me at:** [LinkedIn]([www.linkedin.com/in/ivychang04](https://www.linkedin.com/in/ivychang04/)) | yuwenchang0403@gmail.com
+- **Reach me at:** [LinkedIn](https://www.linkedin.com/in/ivychang04/) | yuwenchang0403@gmail.com
 
 
 ## GitHub Stats
