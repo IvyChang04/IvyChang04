@@ -16,7 +16,6 @@ I am a Software Engineer who loves architecting scalable distributed systems, in
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=IvyChang04&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="Ivy's GitHub Stats" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IvyChang04&theme=radical&hide_border=true&hide_progress=true" alt="Top Languages" />
 </div>
 
