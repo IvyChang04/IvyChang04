@@ -1,6 +1,6 @@
 # Hi there, I'm Yu-Wen (Ivy) Chang!
 
-**M.S. Computer Science @ CSUF | Full Stack & Security Software Engineer**
+**Software Engineer @ Sweep Digital Inc. | M.S. Computer Science @ CSUF**
 
 I am a Software Engineer who loves architecting scalable distributed systems, integrating AI models, and hardening infrastructure. Whether I'm building event-driven RAG systems, optimizing GPU algorithms, or defending networks in competitive cybersecurity environments, I focus on delivering high-performance, secure solutions.
 
@@ -9,7 +9,7 @@ I am a Software Engineer who loves architecting scalable distributed systems, in
 - **Experience:** Software Engineer at Sweep Digital Inc., building full-stack analytics platforms with React Native, Supabase, and GPT-5.
 - **Security:** Blue Team member for the Offensive Security Society (OSS), actively competing in WRCCDC.
 - **Currently exploring:** Advanced local LLM inference (Llama 3) and CUDA parallel programming.
-- **Reach me at:** [LinkedIn](https://www.linkedin.com/in/ivychang04/) | yuwenchang0403@gmail.com
+- **Reach me at:** [LinkedIn](https://www.linkedin.com/in/ivychang04/) | [Website](https://ivychang04.github.io/portfolio/) | yuwenchang0403@gmail.com
 
 
 ## GitHub Stats
@@ -27,7 +27,7 @@ I am a Software Engineer who loves architecting scalable distributed systems, in
 | **[Tech Trend Tracker](https://github.com/Tin-Ko/TechTrendTracker)** | Distributed data pipeline processing 10,000+ job descriptions to visualize real-time tech skill demands using local Llama 3 inference. | Python, Go, PySpark, React, RabbitMQ |
 | **[GPU-Accelerated ARBAC](https://github.com/Tin-Ko/GPU-accelerated-RBAC-policy-analysis)** | Researched and implemented GPU-optimized algorithms for policy analysis, achieving a 60x speedup via parallel CUDA kernels. | C/C++, CUDA |
 | **[WRCCDC Blue Team Toolkit](https://github.com/Offensive-Security-Society-Blue-Team/wrccdc)** | Automated cross-platform system hardening, vulnerability scanning, and incident response toolkit for defensive cybersecurity competitions. | Shell, PowerShell, Ansible, Docker |
-| **[Skin Tone Analysis](https://github.com/IvyChang04/skin-tone-analysis)** | AI-powered web app delivering personalized color recommendations through image processing. | JavaScript, HTML/CSS |
+| **[TarotTale](https://github.com/IvyChang04/Tarot-reader)** | A fully client-side tarot web app that uses Chrome's built-in Gemini Nano AI to weave traditional card meanings into personalized, 100% private readings entirely on your device. | React, TypeScript, Browser-based LLM (Gemini Nano)|
 
 
 ## Technical Skills
