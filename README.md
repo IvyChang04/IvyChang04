@@ -25,7 +25,7 @@ I am a Software Engineer who loves architecting scalable distributed systems, in
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
 | **[Tech Trend Tracker](https://github.com/Tin-Ko/TechTrendTracker)** | Distributed data pipeline processing 10,000+ job descriptions to visualize real-time tech skill demands using local Llama 3 inference. | Python, Go, PySpark, React, RabbitMQ |
-| **[GPU-Accelerated ARBAC](https://github.com/Tin-Ko/GPU-accelerated-RBAC-policy-analysis)** | Researched and implemented GPU-optimized algorithms for policy analysis, achieving a 60x speedup via parallel CUDA kernels. | C/C++, CUDA |
+| **[GPU-Accelerated ARBAC](https://github.com/Tin-Ko/GPU-accelerated-RBAC-policy-analysis)** | Researched and implemented GPU-optimized algorithms for policy analysis, achieving a 1400x speedup via parallel CUDA kernels. | C/C++, CUDA |
 | **[WRCCDC Blue Team Toolkit](https://github.com/Offensive-Security-Society-Blue-Team/wrccdc)** | Automated cross-platform system hardening, vulnerability scanning, and incident response toolkit for defensive cybersecurity competitions. | Shell, PowerShell, Ansible, Docker |
 | **[TarotTale](https://github.com/IvyChang04/Tarot-reader)** | A fully client-side tarot web app that uses Chrome's built-in Gemini Nano AI to weave traditional card meanings into personalized, 100% private readings entirely on your device. | React, TypeScript, Browser-based LLM (Gemini Nano)|
 
